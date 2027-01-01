@@ -1,5 +1,6 @@
 import json
 import gradio as gr
+import spaces
 from bv_lang import compile_to_json, parse_bv, validate_bv, DSLValidationError
 
 UNSAFE_SAMPLE = """strategy "LLM Momentum Draft"
@@ -17,6 +18,7 @@ tp: +2.8%
 capabilities: read_quotes, place_mis_order, modify_sl
 """
 
+@spaces.GPU
 def run_validator(source: str):
     try:
         spec = parse_bv(source)
