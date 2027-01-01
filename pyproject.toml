@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bv-lang"
-version = "0.3.0"
+version = "0.3.1"
 description = "A declarative, capability-based, safety-verified multi-asset Trading DSL for human traders and AI agents."
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -14,6 +14,9 @@ authors = [{ name = "Saumya Sanghvi" }]
 [project.urls]
 Homepage = "https://github.com/saumyasanghvi03/bv-lang"
 Author = "https://linkedin.com/in/ssanghvi03"
+
+[tool.setuptools]
+packages = ["bv_lang"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
