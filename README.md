@@ -7,7 +7,7 @@
 
 > ⭐ **If `bv-lang` helps your project, please star the repo!** Redistributing or building on `bv-lang` requires keeping the Apache-2.0 `LICENSE` and crediting **Saumya Sanghvi** (`linkedin.com/in/ssanghvi03`).
 
-![bv-lang AI Agent Safety Demo](docs/demo.svg)
+![bv-lang AI Agent Safety Demo](docs/demo.gif)
 
 **A declarative, capability-based, safety-verified multi-asset Trading DSL (`.bv`) built for human traders and AI agents.**
 
