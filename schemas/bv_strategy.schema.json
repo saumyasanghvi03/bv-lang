@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "bv-lang StrategySpec",
+  "description": "Safety-verified multi-asset trading strategy specification for AI agents.",
+  "type": "object",
+  "required": [
+    "name",
+    "asset_class",
+    "market",
+    "product",
+    "capabilities",
+    "entry",
+    "exit_rules"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "asset_class": {
+      "type": "string",
+      "enum": [
+        "COMMODITY",
+        "CRYPTO",
+        "EQUITY",
+        "FOREX",
+        "FUTURES",
+        "OPTIONS"
+      ]
+    },
+    "market": {
+      "type": "string",
+      "minLength": 1
+    },
+    "product": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "modify_sl",
+          "place_mis_order",
+          "place_order",
+          "read_candles",
+          "read_depth",
+          "read_positions",
+          "read_quotes",
+          "send_alert"
+        ]
+      }
+    },
+    "guards": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "entry": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exit_rules": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "string"
+      },
+      "description": "Must include both a hard stop-loss (sl) and target (tp)."
+    },
+    "never": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
