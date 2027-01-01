@@ -1,6 +1,7 @@
 # bv-lang
 
 ![CI](https://github.com/saumyasanghvi03/bv-lang/actions/workflows/ci.yml/badge.svg)
+![PyPI](https://img.shields.io/pypi/v/bv-lang.svg)
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-green.svg)
 
@@ -63,10 +64,7 @@ DSLValidationError: Capability violation: 'sell_cnc' is strictly forbidden.
 ## Quickstart
 
 ```bash
-git clone https://github.com/saumyasanghvi03/bv-lang.git
-cd bv-lang
-pip install pytest
-pytest -v
+pip install bv-lang
 ```
 
 ```python
@@ -80,8 +78,8 @@ print(json_spec)
 - [x] v0.3 Multi-asset parser, formal SL/TP contracts & capability leashes (`13/13` pytest)
 - [x] JSON Schema export for LLM structured outputs (`schemas/bv_strategy.schema.json`)
 - [x] Automated PyPI Trusted Publisher workflow (`.github/workflows/publish.yml`)
+- [x] PyPI release (`pip install bv-lang` — `v0.3.1` live!)
 - [ ] Plug-and-play broker adapters (DhanHQ, Fyers, Zerodha, Binance)
-- [ ] PyPI release (`pip install bv-lang`)
 
 ## Contributing
 PRs welcome for new broker adapters, asset-class validators, and example `.bv` strategies! If `bv-lang` helps your workflow, give it a ⭐ on GitHub.
