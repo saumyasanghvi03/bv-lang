@@ -8,6 +8,10 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-green.svg)
 ![Zero Telemetry](https://img.shields.io/badge/telemetry-zero-brightgreen.svg)
 ![Multi-Asset](https://img.shields.io/badge/assets-6%20classes-purple.svg)
+![Capabilities](https://img.shields.io/badge/capabilities-allowlisted-0ea5e9.svg)
+![CNC Protection](https://img.shields.io/badge/sell__cnc-hard--blocked-ef4444.svg)
+![Hard SL](https://img.shields.io/badge/stop--loss-mandatory-10b981.svg)
+![JSON Schema](https://img.shields.io/badge/LLM%20schema-draft%202020--12-6366f1.svg)
 [![Live Playground](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Playground-yellow.svg)](https://huggingface.co/spaces/ssanghvi03/bv-lang-playground)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink.svg)](https://github.com/sponsors/saumyasanghvi03)
 
