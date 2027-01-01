@@ -75,8 +75,9 @@ print(json_spec)
 ```
 
 ## Roadmap
-- [x] v0.3 Multi-asset parser, formal SL/TP contracts & capability leashes (`12/12` pytest)
-- [ ] JSON Schema export for LLM structured outputs
+- [x] v0.3 Multi-asset parser, formal SL/TP contracts & capability leashes (`13/13` pytest)
+- [x] JSON Schema export for LLM structured outputs (`schemas/bv_strategy.schema.json`)
+- [x] Automated PyPI Trusted Publisher workflow (`.github/workflows/publish.yml`)
 - [ ] Plug-and-play broker adapters (DhanHQ, Fyers, Zerodha, Binance)
 - [ ] PyPI release (`pip install bv-lang`)
 
