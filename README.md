@@ -85,7 +85,7 @@ print(json_spec)
 PRs welcome for new broker adapters, asset-class validators, and example `.bv` strategies! If `bv-lang` helps your workflow, give it a ⭐ on GitHub.
 
 ## Author
-Made by **Saumya Sanghvi** — [linkedin.com/in/ssanghvi03](https://linkedin.com/in/ssanghvi03)
+Made by **Saumya Sanghvi** (Creator of **BlockVista**) — [linkedin.com/in/ssanghvi03](https://linkedin.com/in/ssanghvi03)
 
 ## License
 Apache-2.0
