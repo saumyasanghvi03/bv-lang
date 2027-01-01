@@ -4,8 +4,11 @@
 ![PyPI](https://img.shields.io/pypi/v/bv-lang.svg)
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-green.svg)
+[![Live Playground](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Playground-yellow.svg)](https://huggingface.co/spaces/ssanghvi03/bv-lang-playground)
 
 > ⭐ **If `bv-lang` helps your project, please star the repo!** Redistributing or building on `bv-lang` requires keeping the Apache-2.0 `LICENSE` and crediting **Saumya Sanghvi** (`linkedin.com/in/ssanghvi03`).
+
+**🚀 Try it live in your browser (zero install):** [Hugging Face Spaces Playground](https://huggingface.co/spaces/ssanghvi03/bv-lang-playground)
 
 ![bv-lang AI Agent Safety Demo](docs/demo.gif)
 
