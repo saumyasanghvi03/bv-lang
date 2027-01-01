@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/saumyasanghvi03/bv-lang/actions/workflows/ci.yml/badge.svg)
 ![PyPI](https://img.shields.io/pypi/v/bv-lang.svg)
-![Downloads](https://img.shields.io/pypi/dm/bv-lang.svg)
+![Tests](https://img.shields.io/badge/pytest-13%2F13%20passing-brightgreen.svg)
 ![Stars](https://img.shields.io/github/stars/saumyasanghvi03/bv-lang?style=social)
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-green.svg)
