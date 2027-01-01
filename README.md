@@ -2,9 +2,14 @@
 
 ![CI](https://github.com/saumyasanghvi03/bv-lang/actions/workflows/ci.yml/badge.svg)
 ![PyPI](https://img.shields.io/pypi/v/bv-lang.svg)
+![Downloads](https://img.shields.io/pypi/dm/bv-lang.svg)
+![Stars](https://img.shields.io/github/stars/saumyasanghvi03/bv-lang?style=social)
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-green.svg)
+![Zero Telemetry](https://img.shields.io/badge/telemetry-zero-brightgreen.svg)
+![Multi-Asset](https://img.shields.io/badge/assets-6%20classes-purple.svg)
 [![Live Playground](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Playground-yellow.svg)](https://huggingface.co/spaces/ssanghvi03/bv-lang-playground)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink.svg)](https://github.com/sponsors/saumyasanghvi03)
 
 > ⭐ **If `bv-lang` helps your project, please star the repo!** Redistributing or building on `bv-lang` requires keeping the Apache-2.0 `LICENSE` and crediting **Saumya Sanghvi** (`linkedin.com/in/ssanghvi03`).
 
