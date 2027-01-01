@@ -149,3 +149,11 @@ def test_unsupported_asset_class_rejected():
     """
     with pytest.raises(DSLValidationError, match="Unsupported asset_class"):
         parse_bv(src)
+
+
+def test_json_schema_export():
+    from bv_lang import ALLOWED_CAPABILITIES, SUPPORTED_ASSET_CLASSES, get_strategy_json_schema
+    schema = get_strategy_json_schema()
+    assert schema["type"] == "object"
+    assert set(schema["properties"]["asset_class"]["enum"]) == SUPPORTED_ASSET_CLASSES
+    assert set(schema["properties"]["capabilities"]["items"]["enum"]) == ALLOWED_CAPABILITIES

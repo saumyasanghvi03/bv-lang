@@ -8,6 +8,7 @@ from .parser import (
     parse_bv,
     validate_bv,
 )
+from .schema import get_strategy_json_schema
 
 __all__ = [
     "ALLOWED_CAPABILITIES",
@@ -16,6 +17,7 @@ __all__ = [
     "DSLValidationError",
     "StrategySpec",
     "compile_to_json",
+    "get_strategy_json_schema",
     "parse_bv",
     "validate_bv",
 ]
