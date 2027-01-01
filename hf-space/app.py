@@ -1,6 +1,6 @@
 import json
 import gradio as gr
-from bv_lang import parse_and_validate, DSLValidationError
+from bv_lang import compile_to_json, parse_bv, validate_bv, DSLValidationError
 
 UNSAFE_SAMPLE = """strategy "LLM Momentum Draft"
 asset: EQUITY
@@ -17,10 +17,11 @@ tp: +2.8%
 capabilities: read_quotes, place_mis_order, modify_sl
 """
 
-def validate_bv(source: str):
+def run_validator(source: str):
     try:
-        spec = parse_and_validate(source)
-        return "✅ PASSED — Safe to compile to JSON", json.dumps(spec, indent=2)
+        spec = parse_bv(source)
+        validate_bv(spec)
+        return "✅ PASSED — Safe to compile to JSON", compile_to_json(spec)
     except DSLValidationError as exc:
         return f"❌ BLOCKED — {exc}", "{}"
     except Exception as exc:
@@ -45,7 +46,7 @@ with gr.Blocks(title="bv-lang — Safety-Verified Trading DSL") as demo:
 
     btn_unsafe.click(lambda: UNSAFE_SAMPLE, outputs=code)
     btn_valid.click(lambda: VALID_SAMPLE, outputs=code)
-    btn_run.click(validate_bv, inputs=code, outputs=[status, output])
+    btn_run.click(run_validator, inputs=code, outputs=[status, output])
 
 if __name__ == "__main__":
     demo.launch()
